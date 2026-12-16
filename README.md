@@ -34,6 +34,7 @@
 
 ---
 
+<!--
 ## 💻 Skills & Technologies
 
 ### Languages
@@ -64,7 +65,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![YOLOv8](https://img.shields.io/badge/YOLOv8-FF6F00?style=for-the-badge&logo=ultralytics&logoColor=white)](https://ultralytics.com/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
-
+-->
 
 ## 🚀 My Projects
 ### 📱 Full Stack / IoT
